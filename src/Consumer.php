@@ -32,7 +32,7 @@ class Consumer extends Worker
     /** @var AMQPChannel */
     protected $channel;
 
-    protected $currentJob;
+    public $currentJob;
 
     public function setContainer(Container $value): void
     {
